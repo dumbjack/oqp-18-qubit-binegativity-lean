@@ -1,0 +1,28 @@
+schema_version: "0.4"
+title: "Ishizaka's Theorem (2004): Positivity of Two-Qubit Bi-Negativity (Open Quantum Problem 18)"
+description: >
+  Lean 4 formalization by Gemini Neon of Satoshi Ishizaka's theorem (2004)
+  (OpenQuantumProblem18.qubit_binegativity from google-deepmind/formal-conjectures):
+  for every two-qubit density matrix σ on ℂ² ⊗ ℂ², the bi-negativity |σ^{T₂}|^{T₂} is
+  positive semidefinite. Proved via reduction to a rank-3 PPT/NPT spectral split,
+  Autonne–Takagi factorization, SO(3, ℂ) → SL₂(ℂ) lifting into the Bell basis normal form,
+  a Minkowski/Aczél trace bound, and a 3-term sum-of-squares positivity identity for
+  K₁ ⊗ K₂ + V ⪰ 0.
+authors:
+  - name: "Hong Haomiao (洪浩淼)"
+    github: "dumbjack"
+    email: "281856524+dumbjack@users.noreply.github.com"
+  - name: "Gemini Neon"
+    role: "AI formalization"
+source:
+  repository: "https://github.com/google-deepmind/formal-conjectures"
+  file: "FormalConjectures/OpenQuantumProblems/18.lean"
+  theorems:
+    - "OpenQuantumProblem18.qubit_binegativity"
+references:
+  - "S. Ishizaka, Binegativity and geometry of entangled states in two qubits, Phys. Rev. A 69, 020301(R) (2004), arXiv:quant-ph/0308056."
+  - "K. Audenaert, B. De Moor, K. G. H. Vollbrecht, and R. F. Werner, Asymptotic relative entropy of entanglement for orthogonally invariant states, Phys. Rev. A 66, 032310 (2002), arXiv:quant-ph/0204143."
+  - "Open Quantum Problems, Problem 18: Qubit Bi-Negativity (https://oqp.iqoqi.oeaw.ac.at/qubit-bi-negativity)."
+lean_version: "leanprover/lean4:v4.36.0"
+mathlib_rev: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+license: "Apache-2.0"
